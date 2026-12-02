@@ -1,0 +1,18 @@
+atribut,nilai,urutan,transaksi,terlambat,persen_terlambat
+Tingkat kelas,Kelas 1,1,28,11,39.3
+Tingkat kelas,Kelas 2,2,40,10,25.0
+Tingkat kelas,Kelas 3,3,64,12,18.8
+Tingkat kelas,Kelas 4,4,85,18,21.2
+Tingkat kelas,Kelas 5,5,96,21,21.9
+Tingkat kelas,Kelas 6,6,69,9,13.0
+Seri buku,BIDIK P5 Gaya Hidup Berkelanjutan,1,104,37,35.6
+Seri buku,BIDIK P5 Kearifan Lokal,2,145,30,20.7
+Seri buku,SIMASTER,3,78,9,11.5
+Seri buku,SPM PLUS,4,55,5,9.1
+Lama pinjam,≤ 3 hari,1,43,17,39.5
+Lama pinjam,4–7 hari,2,262,48,18.3
+Lama pinjam,8–14 hari,3,50,10,20.0
+Lama pinjam,> 14 hari,4,27,6,22.2
+Riwayat terlambat,0 kali,1,341,59,17.3
+Riwayat terlambat,1 kali,2,30,14,46.7
+Riwayat terlambat,≥ 2 kali,3,11,8,72.7

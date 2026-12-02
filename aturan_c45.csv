@@ -1,0 +1,25 @@
+no_aturan,kondisi,peluang_terlambat,transaksi,level
+A01,Riwayat terlambat = 1 kali DAN Lama pinjam = 4–7 hari DAN Seri buku = BIDIK P5 Gaya Hidup Berkelanjutan,0.89,3,Tinggi
+A02,Riwayat terlambat = 1 kali DAN Lama pinjam = 8–14 hari,0.89,3,Tinggi
+A03,Riwayat terlambat = ≥ 2 kali,0.872,11,Tinggi
+A04,Riwayat terlambat = 0 kali DAN Seri buku = BIDIK P5 Gaya Hidup Berkelanjutan DAN Tingkat kelas = Kelas 1,0.735,6,Tinggi
+A05,Riwayat terlambat = 0 kali DAN Seri buku = BIDIK P5 Gaya Hidup Berkelanjutan DAN Tingkat kelas = Kelas 3,0.714,14,Tinggi
+A06,Riwayat terlambat = 0 kali DAN Seri buku = BIDIK P5 Gaya Hidup Berkelanjutan DAN Tingkat kelas = Kelas 4,0.702,12,Tinggi
+A07,Riwayat terlambat = 0 kali DAN Seri buku = BIDIK P5 Gaya Hidup Berkelanjutan DAN Tingkat kelas = Kelas 5,0.698,20,Tinggi
+A08,Riwayat terlambat = 1 kali DAN Lama pinjam = ≤ 3 hari,0.695,7,Tinggi
+A09,Riwayat terlambat = 1 kali DAN Lama pinjam = > 14 hari,0.673,2,Tinggi
+A10,Riwayat terlambat = 1 kali DAN Lama pinjam = 4–7 hari DAN Seri buku = BIDIK P5 Kearifan Lokal,0.659,8,Tinggi
+A11,Riwayat terlambat = 0 kali DAN Seri buku = BIDIK P5 Kearifan Lokal DAN Tingkat kelas = Kelas 1,0.621,19,Tinggi
+A12,Riwayat terlambat = 0 kali DAN Seri buku = BIDIK P5 Gaya Hidup Berkelanjutan DAN Tingkat kelas = Kelas 2,0.618,6,Tinggi
+A13,Riwayat terlambat = 1 kali DAN Lama pinjam = 4–7 hari DAN Seri buku = SIMASTER,0.536,4,Sedang
+A14,Riwayat terlambat = 0 kali DAN Seri buku = BIDIK P5 Kearifan Lokal DAN Tingkat kelas = Kelas 5,0.534,21,Sedang
+A15,Riwayat terlambat = 0 kali DAN Seri buku = BIDIK P5 Kearifan Lokal DAN Tingkat kelas = Kelas 2,0.519,31,Sedang
+A16,Riwayat terlambat = 0 kali DAN Seri buku = SIMASTER DAN Tingkat kelas = Kelas 3,0.38,1,Rendah
+A17,Riwayat terlambat = 0 kali DAN Seri buku = SIMASTER DAN Tingkat kelas = Kelas 4,0.365,46,Rendah
+A18,Riwayat terlambat = 0 kali DAN Seri buku = BIDIK P5 Gaya Hidup Berkelanjutan DAN Tingkat kelas = Kelas 6,0.357,32,Rendah
+A19,Riwayat terlambat = 0 kali DAN Seri buku = BIDIK P5 Kearifan Lokal DAN Tingkat kelas = Kelas 4,0.266,14,Rendah
+A20,Riwayat terlambat = 1 kali DAN Lama pinjam = 4–7 hari DAN Seri buku = SPM PLUS,0.256,3,Rendah
+A21,Riwayat terlambat = 0 kali DAN Seri buku = BIDIK P5 Kearifan Lokal DAN Tingkat kelas = Kelas 3,0.23,44,Rendah
+A22,Riwayat terlambat = 0 kali DAN Seri buku = SPM PLUS DAN Tingkat kelas = Kelas 5,0.23,44,Rendah
+A23,Riwayat terlambat = 0 kali DAN Seri buku = SPM PLUS DAN Tingkat kelas = Kelas 6,0.172,6,Rendah
+A24,Riwayat terlambat = 0 kali DAN Seri buku = SIMASTER DAN Tingkat kelas = Kelas 6,0.056,25,Rendah

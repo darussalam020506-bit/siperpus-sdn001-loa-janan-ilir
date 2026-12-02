@@ -1,0 +1,400 @@
+no_trx,status,peluang_terlambat,level
+TRX-001,Kembali,0.22,Rendah
+TRX-002,Kembali,0.105,Rendah
+TRX-003,Kembali,0.606,Tinggi
+TRX-004,Kembali,0.478,Sedang
+TRX-005,Kembali,0.478,Sedang
+TRX-006,Kembali,0.291,Rendah
+TRX-007,Kembali,0.465,Sedang
+TRX-008,Kembali,0.478,Sedang
+TRX-009,Kembali,0.326,Rendah
+TRX-010,Kembali,0.606,Tinggi
+TRX-011,Terlambat (3 Hari),0.619,Tinggi
+TRX-012,Terlambat (1 Hari),0.291,Rendah
+TRX-013,Kembali,0.22,Rendah
+TRX-014,Kembali,0.606,Tinggi
+TRX-015,Kembali,0.738,Tinggi
+TRX-016,Kembali,0.304,Rendah
+TRX-017,Kembali,0.744,Tinggi
+TRX-018,Kembali,0.291,Rendah
+TRX-019,Kembali,0.149,Rendah
+TRX-020,Kembali,0.291,Rendah
+TRX-021,Kembali,0.299,Rendah
+TRX-022,Kembali,0.326,Rendah
+TRX-023,Kembali,0.291,Rendah
+TRX-024,Kembali,0.291,Rendah
+TRX-025,Kembali,0.291,Rendah
+TRX-026,Kembali,0.22,Rendah
+TRX-027,Kembali,0.326,Rendah
+TRX-028,Kembali,0.304,Rendah
+TRX-029,Terlambat (2 Hari),0.623,Tinggi
+TRX-030,Terlambat (1 Hari),0.393,Rendah
+TRX-031,Kembali,0.304,Rendah
+TRX-032,Kembali,0.291,Rendah
+TRX-033,Kembali,0.291,Rendah
+TRX-034,Kembali,0.291,Rendah
+TRX-035,Kembali,0.291,Rendah
+TRX-036,Kembali,0.623,Tinggi
+TRX-037,Kembali,0.623,Tinggi
+TRX-038,Kembali,0.623,Tinggi
+TRX-039,Terlambat (1 Hari),0.606,Tinggi
+TRX-040,Kembali,0.326,Rendah
+TRX-041,Kembali,0.465,Sedang
+TRX-042,Kembali,0.478,Sedang
+TRX-043,Terlambat (1 Hari),0.465,Sedang
+TRX-044,Terlambat (6 Hari),0.315,Rendah
+TRX-045,Kembali,0.623,Tinggi
+TRX-046,Terlambat (4 Hari),0.623,Tinggi
+TRX-047,Kembali,0.635,Tinggi
+TRX-048,Kembali,0.156,Rendah
+TRX-049,Kembali,0.393,Rendah
+TRX-050,Kembali,0.113,Rendah
+TRX-051,Terlambat (1 Hari),0.746,Tinggi
+TRX-052,Kembali,0.518,Sedang
+TRX-053,Kembali,0.22,Rendah
+TRX-054,Kembali,0.105,Rendah
+TRX-055,Kembali,0.393,Rendah
+TRX-056,Kembali,0.22,Rendah
+TRX-057,Terlambat (8 Hari),0.22,Rendah
+TRX-058,Kembali,0.291,Rendah
+TRX-059,Kembali,0.315,Rendah
+TRX-060,Terlambat (1 Hari),0.315,Rendah
+TRX-061,Terlambat (5 Hari),0.315,Rendah
+TRX-062,Kembali,0.304,Rendah
+TRX-063,Kembali,0.113,Rendah
+TRX-064,Kembali,0.393,Rendah
+TRX-065,Kembali,0.478,Sedang
+TRX-066,Kembali,0.304,Rendah
+TRX-067,Kembali,0.478,Sedang
+TRX-068,Kembali,0.22,Rendah
+TRX-069,Kembali,0.478,Sedang
+TRX-070,Kembali,0.478,Sedang
+TRX-071,Kembali,0.478,Sedang
+TRX-072,Kembali,0.478,Sedang
+TRX-073,Terlambat (5 Hari),0.478,Sedang
+TRX-074,Kembali,0.478,Sedang
+TRX-075,Kembali,0.478,Sedang
+TRX-076,Terlambat (5 Hari),0.478,Sedang
+TRX-077,Kembali,0.478,Sedang
+TRX-078,Kembali,0.618,Tinggi
+TRX-079,Kembali,0.618,Tinggi
+TRX-080,Terlambat (2 Hari),0.864,Tinggi
+TRX-081,Kembali,0.304,Rendah
+TRX-082,Kembali,0.291,Rendah
+TRX-083,Kembali,0.22,Rendah
+TRX-084,Kembali,0.618,Tinggi
+TRX-085,Kembali,0.315,Rendah
+TRX-086,Terlambat (5 Hari),0.291,Rendah
+TRX-087,Kembali,0.105,Rendah
+TRX-088,Kembali,0.291,Rendah
+TRX-089,Kembali,0.326,Rendah
+TRX-090,Kembali,0.304,Rendah
+TRX-091,Kembali,0.22,Rendah
+TRX-092,Kembali,0.817,Tinggi
+TRX-093,Terlambat (4 Hari),0.304,Rendah
+TRX-094,Kembali,0.304,Rendah
+TRX-095,Kembali,0.304,Rendah
+TRX-096,Kembali,0.719,Tinggi
+TRX-097,Kembali,0.465,Sedang
+TRX-098,Kembali,0.22,Rendah
+TRX-099,Kembali,0.518,Sedang
+TRX-100,Kembali,0.291,Rendah
+TRX-101,Kembali,0.478,Sedang
+TRX-102,Kembali,0.304,Rendah
+TRX-103,Terlambat (19 Hari),0.465,Sedang
+TRX-104,Kembali,0.606,Tinggi
+TRX-105,Kembali,0.606,Tinggi
+TRX-106,Terlambat (2 Hari),0.743,Tinggi
+TRX-107,Kembali,0.163,Rendah
+TRX-108,Kembali,0.744,Tinggi
+TRX-109,Kembali,0.319,Rendah
+TRX-110,Terlambat (2 Hari),0.507,Sedang
+TRX-111,Kembali,0.24,Rendah
+TRX-112,Terlambat (1 Hari),0.652,Tinggi
+TRX-113,Kembali,0.422,Rendah
+TRX-114,Terlambat (3 Hari),0.764,Tinggi
+TRX-115,Terlambat (8 Hari),0.644,Tinggi
+TRX-116,Kembali,0.319,Rendah
+TRX-117,Kembali,0.122,Rendah
+TRX-118,Terlambat (2 Hari),0.663,Tinggi
+TRX-119,Terlambat (3 Hari),0.327,Rendah
+TRX-120,Kembali,0.494,Sedang
+TRX-121,Kembali,0.327,Rendah
+TRX-122,Kembali,0.606,Tinggi
+TRX-123,Kembali,0.623,Tinggi
+TRX-124,Kembali,0.113,Rendah
+TRX-125,Kembali,0.746,Tinggi
+TRX-126,Kembali,0.746,Tinggi
+TRX-127,Terlambat (1 Hari),0.746,Tinggi
+TRX-128,Terlambat (1 Hari),0.547,Sedang
+TRX-129,Kembali,0.149,Rendah
+TRX-130,Kembali,0.393,Rendah
+TRX-131,Kembali,0.105,Rendah
+TRX-132,Kembali,0.326,Rendah
+TRX-133,Kembali,0.393,Rendah
+TRX-134,Kembali,0.393,Rendah
+TRX-135,Kembali,0.22,Rendah
+TRX-136,Kembali,0.304,Rendah
+TRX-137,Terlambat (1 Hari),0.618,Tinggi
+TRX-138,Kembali,0.304,Rendah
+TRX-139,Kembali,0.518,Sedang
+TRX-140,Kembali,0.326,Rendah
+TRX-141,Kembali,0.304,Rendah
+TRX-142,Kembali,0.22,Rendah
+TRX-143,Terlambat (14 Hari),0.465,Sedang
+TRX-144,Kembali,0.304,Rendah
+TRX-145,Kembali,0.547,Sedang
+TRX-146,Kembali,0.304,Rendah
+TRX-147,Kembali,0.304,Rendah
+TRX-148,Kembali,0.304,Rendah
+TRX-149,Kembali,0.304,Rendah
+TRX-150,Kembali,0.304,Rendah
+TRX-151,Kembali,0.315,Rendah
+TRX-152,Kembali,0.304,Rendah
+TRX-153,Terlambat (6 Hari),0.86,Tinggi
+TRX-154,Kembali,0.22,Rendah
+TRX-155,Kembali,0.393,Rendah
+TRX-156,Kembali,0.304,Rendah
+TRX-157,Kembali,0.105,Rendah
+TRX-158,Kembali,0.291,Rendah
+TRX-159,Terlambat (4 Hari),0.713,Tinggi
+TRX-160,Kembali,0.638,Tinggi
+TRX-161,Kembali,0.291,Rendah
+TRX-162,Kembali,0.315,Rendah
+TRX-163,Kembali,0.304,Rendah
+TRX-164,Kembali,0.406,Rendah
+TRX-165,Kembali,0.746,Tinggi
+TRX-166,Kembali,0.478,Sedang
+TRX-167,Kembali,0.744,Tinggi
+TRX-168,Kembali,0.22,Rendah
+TRX-169,Kembali,0.465,Sedang
+TRX-170,Kembali,0.229,Rendah
+TRX-171,Terlambat (7 Hari),0.638,Tinggi
+TRX-172,Kembali,0.393,Rendah
+TRX-173,Terlambat (7 Hari),0.606,Tinggi
+TRX-174,Kembali,0.638,Tinggi
+TRX-175,Kembali,0.638,Tinggi
+TRX-176,Kembali,0.638,Tinggi
+TRX-177,Kembali,0.22,Rendah
+TRX-178,Terlambat (1 Hari),0.393,Rendah
+TRX-179,Kembali,0.606,Tinggi
+TRX-180,Kembali,0.606,Tinggi
+TRX-181,Kembali,0.606,Tinggi
+TRX-182,Kembali,0.619,Tinggi
+TRX-183,Kembali,0.619,Tinggi
+TRX-184,Terlambat (15 Hari),0.619,Tinggi
+TRX-185,Kembali,0.619,Tinggi
+TRX-186,Terlambat (4 Hari),0.619,Tinggi
+TRX-187,Kembali,0.339,Rendah
+TRX-188,Kembali,0.315,Rendah
+TRX-189,Kembali,0.406,Rendah
+TRX-190,Terlambat (15 Hari),0.876,Tinggi
+TRX-191,Terlambat (15 Hari),0.876,Tinggi
+TRX-192,Kembali,0.229,Rendah
+TRX-193,Kembali,0.156,Rendah
+TRX-194,Terlambat (2 Hari),0.326,Rendah
+TRX-195,Terlambat (1 Hari),0.291,Rendah
+TRX-196,Kembali,0.105,Rendah
+TRX-197,Terlambat (8 Hari),0.817,Tinggi
+TRX-198,Kembali,0.746,Tinggi
+TRX-199,Terlambat (4 Hari),0.746,Tinggi
+TRX-200,Kembali,0.393,Rendah
+TRX-201,Kembali,0.815,Tinggi
+TRX-202,Kembali,0.326,Rendah
+TRX-203,Kembali,0.478,Sedang
+TRX-204,Terlambat (14 Hari),0.635,Tinggi
+TRX-205,Kembali,0.304,Rendah
+TRX-206,Kembali,0.315,Rendah
+TRX-207,Kembali,0.491,Sedang
+TRX-208,Kembali,0.229,Rendah
+TRX-209,Kembali,0.229,Rendah
+TRX-210,Kembali,0.229,Rendah
+TRX-211,Kembali,0.229,Rendah
+TRX-212,Kembali,0.229,Rendah
+TRX-213,Kembali,0.229,Rendah
+TRX-214,Kembali,0.229,Rendah
+TRX-215,Kembali,0.229,Rendah
+TRX-216,Kembali,0.22,Rendah
+TRX-217,Kembali,0.22,Rendah
+TRX-218,Kembali,0.635,Tinggi
+TRX-219,Kembali,0.304,Rendah
+TRX-220,Terlambat (7 Hari),0.618,Tinggi
+TRX-221,Kembali,0.478,Sedang
+TRX-222,Kembali,0.393,Rendah
+TRX-223,Kembali,0.638,Tinggi
+TRX-224,Kembali,0.22,Rendah
+TRX-225,Kembali,0.22,Rendah
+TRX-226,Kembali,0.326,Rendah
+TRX-227,Terlambat (7 Hari),0.738,Tinggi
+TRX-228,Kembali,0.22,Rendah
+TRX-229,Kembali,0.326,Rendah
+TRX-230,Terlambat (6 Hari),0.744,Tinggi
+TRX-231,Kembali,0.478,Sedang
+TRX-232,Kembali,0.304,Rendah
+TRX-233,Kembali,0.315,Rendah
+TRX-234,Kembali,0.229,Rendah
+TRX-235,Kembali,0.229,Rendah
+TRX-236,Kembali,0.291,Rendah
+TRX-237,Terlambat (26 Hari),0.304,Rendah
+TRX-238,Kembali,0.24,Rendah
+TRX-239,Terlambat (2 Hari),0.638,Tinggi
+TRX-240,Kembali,0.319,Rendah
+TRX-241,Kembali,0.652,Tinggi
+TRX-242,Kembali,0.319,Rendah
+TRX-243,Kembali,0.663,Tinggi
+TRX-244,Kembali,0.327,Rendah
+TRX-245,Kembali,0.327,Rendah
+TRX-246,Kembali,0.24,Rendah
+TRX-247,Kembali,0.319,Rendah
+TRX-248,Kembali,0.24,Rendah
+TRX-249,Kembali,0.327,Rendah
+TRX-250,Kembali,0.701,Tinggi
+TRX-251,Kembali,0.122,Rendah
+TRX-252,Kembali,0.638,Tinggi
+TRX-253,Kembali,0.315,Rendah
+TRX-254,Kembali,0.304,Rendah
+TRX-255,Kembali,0.518,Sedang
+TRX-256,Terlambat (3 Hari),0.393,Rendah
+TRX-257,Kembali,0.815,Tinggi
+TRX-258,Terlambat (3 Hari),0.67,Tinggi
+TRX-259,Kembali,0.304,Rendah
+TRX-260,Kembali,0.105,Rendah
+TRX-261,Kembali,0.291,Rendah
+TRX-262,Kembali,0.291,Rendah
+TRX-263,Kembali,0.22,Rendah
+TRX-264,Terlambat (1 Hari),0.465,Sedang
+TRX-265,Kembali,0.393,Rendah
+TRX-266,Kembali,0.465,Sedang
+TRX-267,Kembali,0.465,Sedang
+TRX-268,Kembali,0.478,Sedang
+TRX-269,Kembali,0.113,Rendah
+TRX-270,Kembali,0.315,Rendah
+TRX-271,Terlambat (3 Hari),0.794,Tinggi
+TRX-272,Kembali,0.465,Sedang
+TRX-273,Terlambat (8 Hari),0.229,Rendah
+TRX-274,Terlambat (1 Hari),0.746,Tinggi
+TRX-275,Kembali,0.393,Rendah
+TRX-276,Terlambat (8 Hari),0.746,Tinggi
+TRX-277,Terlambat (1 Hari),0.22,Rendah
+TRX-278,Kembali,0.22,Rendah
+TRX-279,Terlambat (3 Hari),0.478,Sedang
+TRX-280,Terlambat (13 Hari),0.746,Tinggi
+TRX-281,Kembali,0.465,Sedang
+TRX-282,Kembali,0.706,Tinggi
+TRX-283,Kembali,0.291,Rendah
+TRX-284,Kembali,0.291,Rendah
+TRX-285,Kembali,0.85,Tinggi
+TRX-286,Kembali,0.547,Sedang
+TRX-287,Kembali,0.815,Tinggi
+TRX-288,Kembali,0.393,Rendah
+TRX-289,Kembali,0.22,Rendah
+TRX-290,Kembali,0.815,Tinggi
+TRX-291,Terlambat (5 Hari),0.922,Tinggi
+TRX-292,Terlambat (1 Hari),0.786,Tinggi
+TRX-293,Kembali,0.105,Rendah
+TRX-294,Kembali,0.382,Rendah
+TRX-295,Terlambat (8 Hari),0.623,Tinggi
+TRX-296,Kembali,0.754,Tinggi
+TRX-297,Terlambat (4 Hari),0.393,Rendah
+TRX-298,Terlambat (6 Hari),0.67,Tinggi
+TRX-299,Kembali,0.291,Rendah
+TRX-300,Kembali,0.291,Rendah
+TRX-301,Kembali,0.291,Rendah
+TRX-302,Kembali,0.291,Rendah
+TRX-303,Terlambat (1 Hari),0.85,Tinggi
+TRX-304,Kembali,0.291,Rendah
+TRX-305,Kembali,0.291,Rendah
+TRX-306,Kembali,0.291,Rendah
+TRX-307,Kembali,0.623,Tinggi
+TRX-308,Terlambat (1 Hari),0.478,Sedang
+TRX-309,Kembali,0.393,Rendah
+TRX-310,Kembali,0.326,Rendah
+TRX-311,Terlambat (4 Hari),0.623,Tinggi
+TRX-312,Terlambat (12 Hari),0.478,Sedang
+TRX-313,Terlambat (1 Hari),0.465,Sedang
+TRX-314,Terlambat (1 Hari),0.635,Tinggi
+TRX-315,Kembali,0.393,Rendah
+TRX-316,Kembali,0.547,Sedang
+TRX-317,Kembali,0.393,Rendah
+TRX-318,Kembali,0.744,Tinggi
+TRX-319,Terlambat (2 Hari),0.744,Tinggi
+TRX-320,Terlambat (2 Hari),0.911,Tinggi
+TRX-321,Kembali,0.382,Rendah
+TRX-322,Kembali,0.591,Sedang
+TRX-323,Kembali,0.22,Rendah
+TRX-324,Kembali,0.291,Rendah
+TRX-325,Kembali,0.393,Rendah
+TRX-326,Kembali,0.149,Rendah
+TRX-327,Kembali,0.393,Rendah
+TRX-328,Kembali,0.815,Tinggi
+TRX-329,Kembali,0.315,Rendah
+TRX-330,Kembali,0.602,Tinggi
+TRX-331,Kembali,0.478,Sedang
+TRX-332,Kembali,0.417,Rendah
+TRX-333,Kembali,0.817,Tinggi
+TRX-334,Kembali,0.465,Sedang
+TRX-335,Terlambat (3 Hari),0.711,Tinggi
+TRX-336,Kembali,0.417,Rendah
+TRX-337,Terlambat (3 Hari),0.794,Tinggi
+TRX-338,Kembali,0.706,Tinggi
+TRX-339,Kembali,0.393,Rendah
+TRX-340,Kembali,0.105,Rendah
+TRX-341,Kembali,0.478,Sedang
+TRX-342,Kembali,0.304,Rendah
+TRX-343,Kembali,0.689,Tinggi
+TRX-344,Terlambat (2 Hari),0.86,Tinggi
+TRX-345,Kembali,0.105,Rendah
+TRX-346,Kembali,0.478,Sedang
+TRX-347,Kembali,0.105,Rendah
+TRX-348,Kembali,0.113,Rendah
+TRX-349,Kembali,0.105,Rendah
+TRX-350,Kembali,0.105,Rendah
+TRX-351,Kembali,0.105,Rendah
+TRX-352,Kembali,0.105,Rendah
+TRX-353,Kembali,0.105,Rendah
+TRX-354,Kembali,0.105,Rendah
+TRX-355,Kembali,0.105,Rendah
+TRX-356,Kembali,0.465,Sedang
+TRX-357,Kembali,0.326,Rendah
+TRX-358,Kembali,0.22,Rendah
+TRX-359,Kembali,0.638,Tinggi
+TRX-360,Kembali,0.746,Tinggi
+TRX-361,Terlambat (3 Hari),0.478,Sedang
+TRX-362,Terlambat (4 Hari),0.806,Tinggi
+TRX-363,Terlambat (1 Hari),0.818,Tinggi
+TRX-364,Kembali,0.606,Tinggi
+TRX-365,Dipinjam,0.113,Rendah
+TRX-366,Dipinjam,0.113,Rendah
+TRX-367,Kembali,0.465,Sedang
+TRX-368,Kembali,0.22,Rendah
+TRX-369,Terlambat (1 Hari),0.866,Tinggi
+TRX-370,Kembali,0.465,Sedang
+TRX-371,Terlambat (3 Hari),0.706,Tinggi
+TRX-372,Kembali,0.86,Tinggi
+TRX-373,Terlambat (4 Hari),0.911,Tinggi
+TRX-374,Kembali,0.87,Tinggi
+TRX-375,Kembali,0.465,Sedang
+TRX-376,Dipinjam,0.862,Tinggi
+TRX-377,Dipinjam,0.786,Tinggi
+TRX-378,Kembali,0.382,Rendah
+TRX-379,Dipinjam,0.689,Tinggi
+TRX-380,Kembali,0.685,Tinggi
+TRX-381,Dipinjam,0.689,Tinggi
+TRX-382,Dipinjam,0.478,Sedang
+TRX-383,Kembali,0.291,Rendah
+TRX-384,Dipinjam,0.291,Rendah
+TRX-385,Kembali,0.291,Rendah
+TRX-386,Terlambat (3 Hari),0.815,Tinggi
+TRX-387,Kembali,0.393,Rendah
+TRX-388,Kembali,0.393,Rendah
+TRX-389,Kembali,0.478,Sedang
+TRX-390,Dipinjam,0.737,Tinggi
+TRX-391,Dipinjam,0.304,Rendah
+TRX-392,Kembali,0.304,Rendah
+TRX-393,Dipinjam,0.315,Rendah
+TRX-394,Dipinjam,0.113,Rendah
+TRX-395,Dipinjam,0.291,Rendah
+TRX-396,Dipinjam,0.304,Rendah
+TRX-397,Dipinjam,0.229,Rendah
+TRX-398,Dipinjam,0.22,Rendah
+TRX-399,Dipinjam,0.105,Rendah

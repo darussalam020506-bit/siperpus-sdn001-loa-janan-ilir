@@ -1,0 +1,10 @@
+# Lindungi berkas data (database.sql berisi data siswa) agar tidak bisa diunduh lewat browser
+<FilesMatch "\.(sql|txt|md|log|bak)$">
+  <IfModule mod_authz_core.c>
+    Require all denied
+  </IfModule>
+  <IfModule !mod_authz_core.c>
+    Order allow,deny
+    Deny from all
+  </IfModule>
+</FilesMatch>

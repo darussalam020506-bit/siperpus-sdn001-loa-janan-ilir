@@ -1,40 +1,165 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="id">
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-    <title>SiPerpus SDN 001 Loa Janan Ilir</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link
-      rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap"
-    />
-    <link rel="stylesheet" href="assets/css/style.css" />
-  </head>
-  <body>
-    <div id="login" hidden></div>
-    <div id="app" hidden></div>
-    <div id="toasts" aria-live="polite"></div>
-    <div id="modal-root"></div>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dasbor SM Risiko Keterlambatan</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<div class="wadah">
 
-    <!-- Pustaka pihak ketiga (disimpan lokal agar bisa jalan tanpa internet) -->
-    <script src="assets/js/vendor/JsBarcode.all.min.js"></script>
-    <script src="assets/js/vendor/html5-qrcode.min.js"></script>
+  <!-- Muncul bila assets/data/hasil_sm.js belum dibuat -->
+  <section class="kosong" id="belum-ada-data" hidden>
+    <h2>Data dasbor belum dibuat</h2>
+    <p>Jalankan analisis lebih dulu dari folder <code>dasbor-sm</code>:</p>
+    <p><code>python analisis/main.py</code></p>
+    <p class="muted">Perintah itu membuat berkas <code>dasbor/assets/data/hasil_sm.js</code>. Setelah selesai, muat ulang halaman ini (F5).</p>
+  </section>
 
-    <!-- Data awal untuk mode lokal -->
-    <script src="assets/data/seed.js"></script>
+  <div id="isi" hidden>
+    <!-- 1. Judul -->
+    <header class="kepala">
+      <div class="kepala-atas">
+        <h1>Dasbor SM: Risiko Keterlambatan Pengembalian Buku</h1>
+        <button type="button" class="tombol" id="ganti-tema">Tema gelap</button>
+      </div>
+      <p class="muted">Perpustakaan SDN 001 Loa Janan Ilir · Muhammad Zailani · Ensemble Naïve Bayes + Decision Tree C4.5 · <span id="periode">—</span></p>
+      <p class="lead">Dari <b data-tabel="ringkasan_data" data-kolom="berlabel" data-fmt="int">—</b> peminjaman yang sudah selesai, <b data-tabel="ringkasan_data" data-kolom="terlambat" data-fmt="int">—</b> (<b data-tabel="ringkasan_data" data-kolom="persen_terlambat" data-fmt="d1">—</b>%) dikembalikan terlambat. Atribut yang paling menentukan adalah <b data-tabel="gain_ratio_atribut" data-kolom="atribut" data-fmt="teks">—</b>. Pada 5-fold cross validation, F1 ensemble <b data-tabel="kinerja_model" data-kolom="f1" data-cari="model=Ensemble" data-fmt="d3">—</b>, Naïve Bayes <b data-tabel="kinerja_model" data-kolom="f1" data-cari="model=Naïve Bayes" data-fmt="d3">—</b>, dan C4.5 <b data-tabel="kinerja_model" data-kolom="f1" data-cari="model=C4.5" data-fmt="d3">—</b>.</p>
+    </header>
 
-    <!-- Kode aplikasi (urutan file penting) -->
-    <script src="assets/js/app/01-util.js"></script>
-    <script src="assets/js/app/02-state.js"></script>
-    <script src="assets/js/app/03-model-risiko.js"></script>
-    <script src="assets/js/app/04-ui-dasar.js"></script>
-    <script src="assets/js/app/05-dasbor.js"></script>
-    <script src="assets/js/app/06-sirkulasi.js"></script>
-    <script src="assets/js/app/07-koleksi-anggota.js"></script>
-    <script src="assets/js/app/08-laporan-admin.js"></script>
-    <script src="assets/js/app/09-portal-anggota.js"></script>
-    <script src="assets/js/app/10-whatsapp-kamera.js"></script>
-    <script src="assets/js/app/11-event-mulai.js"></script>
-  </body>
+    <!-- 2. Ringkasan angka -->
+    <section class="bagian" aria-label="Ringkasan data">
+      <div class="ubin">
+        <div class="kartu"><span class="muted">Transaksi peminjaman</span><span class="besar" data-tabel="ringkasan_data" data-kolom="transaksi" data-fmt="int">—</span><span class="muted" id="periode-ubin">—</span></div>
+        <div class="kartu"><span class="muted">Sudah dikembalikan (berlabel)</span><span class="besar" data-tabel="ringkasan_data" data-kolom="berlabel" data-fmt="int">—</span><span class="muted">dipakai melatih dan menguji model</span></div>
+        <div class="kartu"><span class="muted">Dikembalikan terlambat</span><span class="besar" data-tabel="ringkasan_data" data-kolom="terlambat" data-fmt="int">—</span><span class="muted"><span data-tabel="ringkasan_data" data-kolom="persen_terlambat" data-fmt="d1">—</span>% dari yang sudah dikembalikan</span></div>
+        <div class="kartu"><span class="muted">Masih dipinjam</span><span class="besar" data-tabel="ringkasan_data" data-kolom="masih_dipinjam" data-fmt="int">—</span><span class="muted">diberi penanda risiko</span></div>
+        <div class="kartu"><span class="muted">Siswa peminjam</span><span class="besar" data-tabel="ringkasan_data" data-kolom="peminjam" data-fmt="int">—</span><span class="muted">NISN berbeda</span></div>
+      </div>
+    </section>
+
+    <!-- 3. Pola keterlambatan -->
+    <section class="bagian">
+      <h2>Pola keterlambatan</h2>
+      <div class="kartu">
+        <h3>Transaksi per bulan menurut status pengembalian</h3>
+        <div class="legenda"><span><i style="background:var(--s1)"></i>Tepat waktu</span><span><i style="background:var(--s2)"></i>Terlambat</span><span><i style="background:var(--abu)"></i>Masih dipinjam</span></div>
+        <div class="grafik" id="grafik-bulanan"></div>
+      </div>
+      <p class="muted">Persentase terlambat dihitung dari peminjaman yang sudah dikembalikan. Batang oranye berada di atas rata-rata (garis putus-putus).</p>
+      <div class="grid2">
+        <div class="kartu"><h3>Riwayat terlambat siswa</h3><div class="grafik" data-atribut="Riwayat terlambat"></div></div>
+        <div class="kartu"><h3>Seri buku (kategori buku)</h3><div class="grafik" data-atribut="Seri buku"></div></div>
+        <div class="kartu"><h3>Lama pinjam</h3><div class="grafik" data-atribut="Lama pinjam"></div></div>
+        <div class="kartu"><h3>Tingkat kelas</h3><div class="grafik" data-atribut="Tingkat kelas"></div></div>
+      </div>
+    </section>
+
+    <!-- 4. Atribut paling berpengaruh -->
+    <section class="bagian">
+      <h2>Atribut paling berpengaruh</h2>
+      <div class="kartu">
+        <h3>Gain ratio setiap atribut (makin panjang, makin menentukan pemisahan terlambat dan tepat waktu)</h3>
+        <div class="grafik" id="grafik-gain"></div>
+      </div>
+    </section>
+
+    <!-- 5. Perbandingan model -->
+    <section class="bagian">
+      <h2>Perbandingan model</h2>
+      <p class="muted">Rata-rata ± simpangan baku dari stratified 5-fold cross validation (<span data-tabel="ringkasan_data" data-kolom="berlabel" data-fmt="int">—</span> data berlabel, ambang 0,5, pembobotan kelas). Kelas positif = terlambat.</p>
+      <div class="tabel">
+        <table aria-label="Kinerja tiga model">
+          <thead><tr><th>Model</th><th>Akurasi</th><th>Presisi</th><th>Recall</th><th>F1</th></tr></thead>
+          <tbody id="tabel-kinerja"></tbody>
+        </table>
+      </div>
+
+      <div class="putusan" id="hipotesis">
+        <p id="hipo-ya" hidden><b>Hipotesis terpenuhi.</b> Ensemble memperoleh akurasi dan F1 lebih tinggi daripada Naïve Bayes dan C4.5 yang dijalankan sendiri-sendiri.</p>
+        <p id="hipo-tidak" hidden><b>Hipotesis belum terpenuhi pada data ini.</b> Akurasi dan F1 ensemble tidak sekaligus lebih tinggi daripada kedua model tunggal.</p>
+        <p class="muted">Uji ulang 10 × 5-fold: F1 ensemble <b data-tabel="kinerja_model" data-kolom="f1_10x5fold" data-cari="model=Ensemble" data-fmt="d3">—</b> ± <span data-tabel="kinerja_model" data-kolom="sd_f1_10x5fold" data-cari="model=Ensemble" data-fmt="d3">—</span>, Naïve Bayes <b data-tabel="kinerja_model" data-kolom="f1_10x5fold" data-cari="model=Naïve Bayes" data-fmt="d3">—</b> ± <span data-tabel="kinerja_model" data-kolom="sd_f1_10x5fold" data-cari="model=Naïve Bayes" data-fmt="d3">—</span>, C4.5 <b data-tabel="kinerja_model" data-kolom="f1_10x5fold" data-cari="model=C4.5" data-fmt="d3">—</b> ± <span data-tabel="kinerja_model" data-kolom="sd_f1_10x5fold" data-cari="model=C4.5" data-fmt="d3">—</span>. Ensemble mengungguli kedua model tunggal pada F1 di <b data-tabel="ensemble_vs_tunggal" data-kolom="fold_ensemble_unggul" data-cari="metrik=f1" data-fmt="int">—</b> dari <span data-tabel="ensemble_vs_tunggal" data-kolom="total_fold" data-cari="metrik=f1" data-fmt="int">—</span> fold, dan pada akurasi di <b data-tabel="ensemble_vs_tunggal" data-kolom="fold_ensemble_unggul" data-cari="metrik=akurasi" data-fmt="int">—</b> fold.</p>
+      </div>
+
+      <h3>Confusion matrix (gabungan 5 fold)</h3>
+      <div class="grid3" id="confusion-matrix"></div>
+
+      <details>
+        <summary>Hasil setiap fold (5-fold cross validation)</summary>
+        <div class="tabel">
+          <table aria-label="Hasil setiap fold">
+            <thead><tr><th>Model</th><th class="kanan">Fold</th><th class="kanan">Akurasi</th><th class="kanan">Presisi</th><th class="kanan">Recall</th><th class="kanan">F1</th><th class="kanan">TP</th><th class="kanan">FP</th><th class="kanan">FN</th><th class="kanan">TN</th></tr></thead>
+            <tbody id="tabel-fold"></tbody>
+          </table>
+        </div>
+      </details>
+    </section>
+
+    <!-- 6. Aturan C4.5 -->
+    <section class="bagian">
+      <h2>Aturan pohon keputusan C4.5</h2>
+      <p class="muted">Setiap baris adalah satu jalur pohon (kedalaman maksimum 3), diurutkan dari peluang terlambat tertinggi. Kolom transaksi menunjukkan berapa data latih yang jatuh pada jalur itu.</p>
+      <div class="tabel">
+        <table aria-label="Aturan C4.5">
+          <thead><tr><th>No.</th><th>Jika</th><th class="kanan">Peluang terlambat</th><th class="kanan">Transaksi</th><th>Level</th></tr></thead>
+          <tbody id="tabel-aturan"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- 7. Penanda risiko -->
+    <section class="bagian">
+      <h2>Penanda risiko pinjaman yang masih berjalan</h2>
+      <div class="filter" id="filter-level" role="group" aria-label="Saring menurut level"></div>
+      <p class="muted">Level dari peluang terlambat model ensemble: Tinggi ≥ 60%, Sedang 45–59%, Rendah di bawah 45%. Petugas mendahulukan pengingat untuk level Tinggi. Siswa ditampilkan dengan kode anggota. Nilai yang sama disimpan ke kolom <code>risiko</code> tabel peminjaman SiPerpus dan tampil di modul sirkulasi serta dasbor SiPerpus.</p>
+      <div class="tabel">
+        <table aria-label="Penanda risiko pinjaman aktif">
+          <thead><tr><th>No. TRX</th><th>Anggota</th><th>Kelas</th><th>Buku</th><th>Batas kembali</th><th>Lama pinjam</th><th>Riwayat terlambat</th><th class="kanan">Peluang terlambat</th><th>Level</th></tr></thead>
+          <tbody id="tabel-risiko"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- 8. Unduh laporan -->
+    <section class="bagian" id="unduh">
+      <h2>Unduh laporan</h2>
+      <p class="muted">Berkas CSV dibuat oleh <code>analisis/main.py</code> di folder <code>keluaran\csv</code> dan bisa dibuka di Excel. Untuk laporan PDF, tekan tombol cetak lalu pilih <b>Simpan sebagai PDF</b>.</p>
+      <div class="filter">
+        <button type="button" id="cetak">Cetak / simpan PDF</button>
+        <a class="unduh" href="../keluaran/csv/kinerja_model.csv" download>Perbandingan kinerja model</a>
+        <a class="unduh" href="../keluaran/csv/gain_ratio_atribut.csv" download>Atribut paling berpengaruh</a>
+        <a class="unduh" href="../keluaran/csv/keterlambatan_per_atribut.csv" download>Keterlambatan per kelas dan seri buku</a>
+        <a class="unduh" href="../keluaran/csv/aturan_c45.csv" download>Aturan C4.5</a>
+        <a class="unduh" href="../keluaran/csv/penanda_risiko_aktif.csv" download>Penanda risiko pinjaman aktif</a>
+        <a class="unduh" href="../keluaran/csv/risiko_semua_peminjaman.csv" download>Risiko semua peminjaman</a>
+      </div>
+    </section>
+
+    <!-- 9. Metode -->
+    <details>
+      <summary>Metode, definisi, dan catatan data</summary>
+      <ul class="daftar">
+        <li><b>Data:</b> sheet Transaksi dan Buku Induk pada berkas data peminjaman dan pengembalian buku dari sekolah. Peminjaman yang masih berjalan tidak dipakai untuk melatih model.</li>
+        <li><b>Label:</b> terlambat bila status pengembalian “Terlambat (n Hari)”, tepat waktu bila “Kembali”.</li>
+        <li><b>Atribut:</b> tingkat kelas; seri buku (dipakai sebagai kategori buku, karena seluruh buku induk berkategori Penunjang Pendidikan); lama pinjam (selisih tanggal pinjam dan batas kembali); riwayat terlambat (berapa kali siswa itu terlambat sebelum tanggal pinjam).</li>
+        <li><b>Model:</b> Categorical Naïve Bayes (Laplace smoothing) dan Decision Tree C4.5 (simpul dipilih dengan gain ratio, kedalaman maksimum 3). Peluang keduanya dirata-rata (soft voting); terlambat bila peluang ≥ 0,5.</li>
+        <li><b>Pembobotan kelas:</b> bobot = jumlah data ÷ (2 × jumlah data kelas itu); bobot tepat waktu <span data-tabel="ringkasan_data" data-kolom="bobot_tepat" data-fmt="d3">—</span>, bobot terlambat <span data-tabel="ringkasan_data" data-kolom="bobot_terlambat" data-fmt="d3">—</span>.</li>
+        <li><b>Metrik:</b> akurasi = (TP + TN) ÷ semua data; presisi = TP ÷ (TP + FP); recall = TP ÷ (TP + FN); F1 = rata-rata harmonik presisi dan recall.</li>
+        <li><b>Pengujian:</b> stratified 5-fold cross validation (k = 5, random_state 42), ditambah 10 kali pengulangan 5-fold untuk melihat kestabilan hasil.</li>
+        <li><b>Lama pinjam:</b> selisih hari antara batas kembali dan tanggal pinjam, lalu dikelompokkan menjadi ≤ 3, 4–7, 8–14, dan &gt; 14 hari karena kedua algoritma membaca atribut kategorik.</li>
+        <li><b>Penyimpanan:</b> <code>analisis/simpan_database.py</code> menyimpan peluang terlambat setiap peminjaman ke kolom <code>risiko</code> tabel <code>peminjaman</code> di basis data SiPerpus, serta hasil evaluasi ini ke tabel <code>pengaturan</code> (kunci <code>hasil_sm</code>) sehingga menu Laporan → Model risiko (SM) di SiPerpus menampilkan angka yang sama.</li>
+      </ul>
+    </details>
+
+    <p class="muted">Data dibuat <span id="dibuat">—</span> dari <span id="sumber">—</span> oleh <code>analisis/main.py</code>.</p>
+  </div>
+</div>
+
+<!-- Urutan script: data dulu, lalu fungsi bantu, grafik, dan pengisi halaman -->
+<script src="assets/data/hasil_sm.js"></script>
+<script src="assets/js/util.js"></script>
+<script src="assets/js/grafik.js"></script>
+<script src="assets/js/dasbor.js"></script>
+</body>
 </html>
