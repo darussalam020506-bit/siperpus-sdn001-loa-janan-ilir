@@ -118,17 +118,7 @@ case 'status':
     $c = [];
     foreach (['books' => 'buku', 'copies' => 'eksemplar', 'members' => 'anggota', 'loans' => 'peminjaman'] as $k => $t) $c[$k] = (int)$pdo->query("SELECT COUNT(*) FROM $t")->fetchColumn();
     $demo = $pdo->query("SELECT p.anggota_kode, a.nama FROM peminjaman p JOIN anggota a ON a.kode=p.anggota_kode WHERE p.tgl_kembali IS NULL ORDER BY p.no_trx DESC LIMIT 1")->fetch();
-    $set = json_decode(getset('settings', '{}'), true) ?: [];
-    // alamat IP komputer server di jaringan sekolah (untuk QR "Buka di HP")
-    $ips = [];
-    if (!empty($_SERVER['SERVER_ADDR'])) $ips[] = $_SERVER['SERVER_ADDR'];
-    $hn = gethostname();
-    if ($hn) foreach ((gethostbynamel($hn) ?: []) as $ip) $ips[] = $ip;
-    $lan = array_values(array_unique(array_filter($ips, function ($ip) {
-        return preg_match('/^(192\.168\.|10\.|172\.(1[6-9]|2\d|3[01])\.)/', $ip) && strpos($ip, '192.168.56.') !== 0;
-    })));
-    out(['ok' => true, 'counts' => $c, 'demo_anggota' => $demo['anggota_kode'] ?? null, 'demo_nama' => $demo['nama'] ?? null,
-         'operasional' => ($set['modeTanggal'] ?? 'demo') === 'otomatis', 'lan_ips' => $lan]);
+    out(['ok' => true, 'counts' => $c, 'demo_anggota' => $demo['anggota_kode'] ?? null, 'demo_nama' => $demo['nama'] ?? null]);
 
 case 'me':
     out(['session' => $me]);
